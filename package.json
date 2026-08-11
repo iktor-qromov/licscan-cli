@@ -1,0 +1,13 @@
+{
+  "name": "licscan-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Scan package manifests for license fields and denied copyleft identifiers.",
+  "author": "L. Visser",
+  "license": "MIT",
+  "scripts": {
+    "scan": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
